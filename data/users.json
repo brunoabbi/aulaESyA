@@ -1,0 +1,42 @@
+{
+    "admin": {
+        "password": "$2y$10$JGR5i0\/Xh\/Um72hq41dniO7gXxGAuUPa4Rk7P37nFdVHrmm9zE7Na",
+        "role": "admin",
+        "name": "Administrador Principal",
+        "email": "admin@escuela.com",
+        "telefono": "1122334455",
+        "turno": "mañana",
+        "comision": "A",
+        "fecha_registro": "2025-08-31 22:15:19"
+    },
+    "profesor": {
+        "password": "$2y$10$vAm0o\/jVgc2z1lmqBheqJO3JWjTCzQscp1JZXUlmcfJrJocXN2nsK",
+        "role": "profesor",
+        "name": "Profesor Ejemplo",
+        "email": "profesor@escuela.com",
+        "telefono": "1144556677",
+        "turno": "tarde",
+        "comision": "B",
+        "fecha_registro": "2025-08-31 22:15:19"
+    },
+    "alumno": {
+        "password": "$2y$10$uv1qxaC5v\/zOFI9ItuoCvezGz8D8W\/J8dCg8PHE1Z\/eVjIpJ\/zcZK",
+        "role": "alumno",
+        "name": "Alumno Ejemplo",
+        "email": "alumno@escuela.com",
+        "telefono": "1155667788",
+        "turno": "mañana",
+        "comision": "C",
+        "fecha_registro": "2025-08-31 22:15:19"
+    },
+    "lucaselias2115": {
+        "password": "$2y$10$EWlOPlBfNUIdxmCmWl5vEe8dyNVpcsmys3X7YaIATQyFdwETD3Ik6",
+        "role": "admin",
+        "name": "Lucas Serafín Elias",
+        "comision": "D",
+        "email": "lucaselias2115@gmail.com",
+        "telefono": "3815985387",
+        "turno": "tarde",
+        "fecha_registro": "2025-08-26 15:36:41"
+    }
+}
